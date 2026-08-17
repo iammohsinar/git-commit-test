@@ -26,10 +26,13 @@ public class Main {
   }
 
   private static void goodBye() {
+    System.out.println("SIT");
     System.out.println("good bye..!");
   }
 
   private static void hi() {
     System.out.println("hi..!");
+    System.out.println("this is for SIT feature");
   }
+
 }
