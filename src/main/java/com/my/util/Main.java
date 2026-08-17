@@ -32,4 +32,8 @@ public class Main {
   private static void hi() {
     System.out.println("hi..!");
   }
+
+  private static void newUpdatedFeature() {
+    System.out.println("new feature method added");
+  }
 }
