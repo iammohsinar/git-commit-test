@@ -36,4 +36,8 @@ public class Main {
   private static void newUpdatedFeature() {
     System.out.println("new feature method added");
   }
+
+  private static void aNewMethod() {
+    System.out.println("A new feature method added");
+  }
 }
