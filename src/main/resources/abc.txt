@@ -1,6 +1,3 @@
-this is base new-feature-1 master branch for use
-
+this is base for master branch
 
 this is for branches
-
-this is for feature-1 branch

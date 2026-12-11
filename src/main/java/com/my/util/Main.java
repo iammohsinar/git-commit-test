@@ -25,39 +25,19 @@ public class Main {
     }
   }
 
-  private static void sayHello() {
-    System.out.println("say Hello..! feature 2");
-  }
-
   private static void goodBye() {
     System.out.println("good bye..!");
-    System.out.println("feature branch 2");
     System.out.println("this is updated feature from new-feature-1 branch in good bye");
-
   }
 
   private static void hi() {
     System.out.println("hi..!");
-    System.out.println("feature branch 2");
     System.out.println("this is updated feature from new-feature-1 branch in hi");
   }
+}
 
 
 
 private void newFeature3BranchMethod() {
   System.out.println("new feature 3");
-}
-
-
-
-
-
-private void myNewMergeConflictMethod(){
-  System.out.println("this is test merge conflict method");
-}
-
-private void myNewMergeMethod() {
-    System.out.println("new method trying.....!");
-}
-
 }
