@@ -48,4 +48,8 @@ private void myNewMergeConflictMethod(){
   System.out.println("this is test merge conflict method");
 }
 
+private void myNewMergeMethod() {
+    System.out.println("new method trying.....!");
+}
+
 }
