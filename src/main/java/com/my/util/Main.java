@@ -35,3 +35,9 @@ public class Main {
     System.out.println("this is updated feature from new-feature-1 branch in hi");
   }
 }
+
+
+
+private void newFeature3BranchMethod() {
+  System.out.println("new feature 3");
+}
