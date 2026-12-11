@@ -25,12 +25,18 @@ public class Main {
     }
   }
 
+  private static void sayHello() {
+    System.out.println("say Hello..! feature 2");
+  }
+
   private static void goodBye() {
     System.out.println("good bye..!");
+    System.out.println("feature branch 2");
   }
 
   private static void hi() {
     System.out.println("hi..!");
+    System.out.println("feature branch 2");
   }
 
 
