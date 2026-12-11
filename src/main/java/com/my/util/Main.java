@@ -44,6 +44,13 @@ public class Main {
 
 
 
+private void newFeature3BranchMethod() {
+  System.out.println("new feature 3");
+}
+
+
+
+
 
 private void myNewMergeConflictMethod(){
   System.out.println("this is test merge conflict method");
