@@ -32,4 +32,12 @@ public class Main {
   private static void hi() {
     System.out.println("hi..!");
   }
+
+
+
+
+private void myNewMergeConflictMethod(){
+  System.out.println("this is test merge conflict method");
+}
+
 }
