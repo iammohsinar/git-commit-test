@@ -27,10 +27,12 @@ public class Main {
 
   private static void goodBye() {
     System.out.println("good bye..!");
+    System.out.println("this is updated feature from new-feature-1 branch in good bye");
   }
 
   private static void hi() {
     System.out.println("hi..!");
+    System.out.println("this is updated feature from new-feature-1 branch in hi");
   }
 
 
