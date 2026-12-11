@@ -25,13 +25,20 @@ public class Main {
     }
   }
 
+  private static void sayHello() {
+    System.out.println("say Hello..! feature 2");
+  }
+
   private static void goodBye() {
     System.out.println("good bye..!");
+    System.out.println("feature branch 2");
     System.out.println("this is updated feature from new-feature-1 branch in good bye");
+
   }
 
   private static void hi() {
     System.out.println("hi..!");
+    System.out.println("feature branch 2");
     System.out.println("this is updated feature from new-feature-1 branch in hi");
   }
 
