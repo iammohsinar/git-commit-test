@@ -43,4 +43,9 @@ public class Main {
   private static void aNewMethod() {
     System.out.println("A new feature method added");
   }
+  
+private void myNewMergeConflictMethod(){
+  System.out.println("this is test merge conflict method");
+}
+
 }
