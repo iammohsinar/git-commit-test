@@ -26,24 +26,16 @@ public class Main {
   }
 
   private static void goodBye() {
-    System.out.println("SIT");
     System.out.println("good bye..!");
   }
 
   private static void hi() {
     System.out.println("hi..!");
-    System.out.println("this is for SIT feature");
   }
 
 
-  private static void newUpdatedFeature() {
-    System.out.println("new feature method added");
-  }
 
-  private static void aNewMethod() {
-    System.out.println("A new feature method added");
-  }
-  
+
 private void myNewMergeConflictMethod(){
   System.out.println("this is test merge conflict method");
 }
